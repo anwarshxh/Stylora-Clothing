@@ -1,0 +1,199 @@
+.col-md-4 {
+  border: 2px solid rgb(163, 125, 30);
+  border-radius: 5px;
+}
+.about-us {
+  padding-left: 20px;
+}
+.why-shop .card {
+  background: rgb(72, 71, 69) !important;
+  color: #222 !important;
+  border: none;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.10);
+}
+.featured-collections .card {
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+  height: 350px;
+  min-height: 350px;
+  max-height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.featured-collections .card-img:hover {
+  transform: scale(1.1);
+  transition: transform 0.5s ease;
+}
+.featured-collections .card-img {
+  border-radius: 12px 12px 0 0;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 1;
+}
+.featured-collections .card-img-overlay {
+  position: relative;
+  z-index: 2;
+  background: linear-gradient(to top, rgba(30, 30, 30, 0.85) 60%, rgba(30, 30, 30, 0.1) 100%);
+  border-radius: 0 0 12px 12px;
+  padding: 24px 16px 16px 16px;
+}
+.featured-collections .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.featured-collections .col-md-4 {
+  flex: 0 0 calc(33.333% - 3.33px);
+  max-width: calc(33.333% - 3.33px);
+}
+.featured-collections .row {
+  gap: 5px;
+}
+
+.why-shop .card {
+  background: rgba(40, 40, 40, 0.95);
+  border: 1px solid #444;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  padding: 32px 16px;
+  color: #fff;
+  margin-bottom: 24px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.why-shop .card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.about-us {
+  padding-left: 20px;
+}
+
+.about-us .col-md-6:first-child {
+  padding-left: 20px;
+}
+
+.about-us {
+  background-color: #2f302c;
+  border-radius: 10px;
+  border: 2px solid goldenrod;
+}
+
+.featured-collections .card {
+  height: 350px;
+  min-height: 350px;
+  max-height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+
+.featured-collections .card-img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.featured-collections .card-img-overlay {
+  position: relative;
+  z-index: 2;
+}
+.body {
+  margin: 0;
+  font-family: 'Times New Roman', serif;
+  color: #fff;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+.lead,
+.card-title,
+.card-text,
+.text-center,
+.about-us,
+.why-shop,
+.testimonials,
+.newsletter,
+.instagram-feed,
+.blog-section {
+  color: #fff;
+}
+
+.btn-gold {
+  background-color: #C1A057;
+  color: #000;
+  font-size: 18px;
+  font-weight: 800;
+  border-radius: 4px;
+  border: none !important;
+  box-shadow: none !important;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.btn-gold:hover {
+  background-color: #d4af37;
+  color: #000;
+}
+
+.hero {
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 150px;
+  background: url("https://png.pngtree.com/png-vector/20250319/ourmid/pngtree-fasion-women-black-dress-retro-round-sunglasses-vintage-style-metal-circle-png-image_15771175.png") no-repeat right center;
+  background-size: contain;
+}
+.hero-text {
+  max-width: 60%;
+  color: #fff;
+}
+.hero-text img:hover{
+  transform: translateY(-6px) scale(1.06);
+  box-shadow: 0 8px 24px rgba(255, 221, 0, 0.25);
+
+}
+
+.hero-text h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 0px;
+}
+
+.btn-gold {
+  background-color: #C1A057;
+  color: #000;
+  font-size: 18px;
+  font-weight: 800;
+  border-radius: 4px;
+  padding: 12px 28px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.btn-gold:hover {
+  background-color: #d4af37;
+  color: #000;
+}
+
+.col-md-6 {
+  margin-top: 50px;
+  padding: 20px;
+  margin-left: 0px;
+}

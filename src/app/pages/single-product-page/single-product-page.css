@@ -1,0 +1,303 @@
+.product-image-container 
+{
+  background-color: #ebe7df;
+  padding: 20px;
+  border-radius: 0px;
+  border: 2.5px solid gold;
+  height: 450px;
+}
+.main-image {
+  max-height: 450px;
+  align-items: center;
+  width: 100%;
+  object-fit: contain;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.product-container 
+{
+  padding: 20px;
+  max-width: 1500px;
+  margin: 0 auto;
+  background-color: #000000;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+  color: #e0e0e0;
+}
+
+.breadcrumb {
+  background-color: transparent;
+  color: #fff;
+}
+
+.breadcrumb-item.active 
+{
+  color: #fff !important;
+}
+
+.breadcrumb-item+.breadcrumb-item::before {
+  color: #fff !important;
+}
+
+.overall-rating {
+  font-size: 18px;
+  text-align: center;
+}
+
+.overall-rating p {
+  font-size: 27px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.breadcrumb-item a {
+  color: #FFD700;
+  text-decoration: none;
+}
+
+.breadcrumb-item a:hover {
+  color: #ffb700;
+  text-decoration: underline;
+}
+
+.product-image-container
+ {
+  background-color: #ebe7df;
+  padding: 20px;
+  border-radius: 0px;
+  border: 2.5px solid gold;
+  height: 450px;
+}
+
+.main-image {
+  max-height: 450px;
+  align-items: center;
+  width: 100%;
+  object-fit: contain;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.product-title {
+  font-size: 30px;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.brand {
+  font-size: 15px;
+  margin-bottom: 12px;
+  color: #aaa;
+}
+
+.brand a {
+  color: #FFD700;
+  font-weight: 500;
+}
+
+.brand a:hover {
+  color: #ffb700;
+}
+
+.ratings 
+{
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.stars {
+  position: relative;
+  display: inline-block;
+  font-size: 20px;
+  letter-spacing: 2px;
+  color: #FFD700;
+  width: 100px;
+  overflow: hidden;
+}
+
+.empty-stars {
+  color: #444;
+}
+
+.filled-stars {
+  color: #FFD700;
+}
+
+.rating-count {
+  margin-left: 8px;
+  color: #ccc;
+  font-size: 14px;
+}
+
+.price-box 
+{
+  margin: 20px 0;
+  padding: 15px;
+  border-radius: 0px;
+  background: linear-gradient(90deg, #222, #1a1a1a);
+  border: 1px solid #333;
+}
+
+.price-label {
+  font-size: 14px;
+  color: #bbb;
+}
+.current-price {
+  font-size: 32px;
+  color: #FFD700;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.original-price {
+  font-size: 15px;
+  color: #888;
+  text-decoration: line-through;
+}
+
+.discount-badge {
+  color: #FF4C4C;
+  font-size: 14px;
+  margin-left: 5px;
+  font-weight: 500;
+}
+
+.availability-status {
+  color: #4CAF50;
+  font-size: 18px;
+  font-weight: 600;
+}
+.delivery-info {
+  margin: 15px 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.free-delivery {
+  color: #ddd;
+}
+
+.warranty {
+  color: #ddd;
+}
+
+.purchase-options {
+  margin: 20px 0;
+  display: flex;
+  gap: 12px;
+}
+.btn {
+  padding: 10px 16px;
+  border-radius: 3px;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: bold;
+  border: none;
+  transition: all 0.3s ease;
+}
+.btn-add-to-cart {
+  background: linear-gradient(135deg, #cab030, #ffd000);
+  color: #000;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.btn-add-to-cart:hover {
+  box-shadow: 0 0 10px #c4a81e;
+}
+
+.btn-buy-now {
+  background: linear-gradient(135deg, #cb7f0e, #fa8900);
+  color: #fff;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.btn-buy-now:hover {
+  box-shadow: 0 0 10px #FF9900;
+}
+.specs-table
+ {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #1a1a1a;
+  border-radius: 0px;
+  overflow: hidden;
+}
+.specs-table tr
+ {
+  border-bottom: 1px solid #333;
+}
+
+.spec-label {
+  padding: 10px;
+  color: #aaa;
+  width: 150px;
+  font-size: 14px;
+}
+
+.spec-value {
+  padding: 10px;
+  color: #fff;
+  font-size: 14px;
+}
+.description-section
+ {
+  margin: 30px 0;
+  padding: 20px;
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 0px;
+}
+
+.description-section h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #FFD700;
+}
+
+.description-section p {
+  font-size: 15px;
+  color: #ccc;
+  line-height: 1.7;
+}
+.reviews-section
+ {
+  margin: 30px 0;
+  padding: 20px;
+  background-color: #1a1a1a;
+  border-radius: 0px;
+  border: 1px solid #333;
+}
+
+.col-12 h2 {
+  font-size: 30px;
+  color: #f0efe4;
+  text-align: center;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.review-item {
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #333;
+}
+.reviewer-name {
+  margin-left: 10px;
+  font-weight: 500;
+  color: #FFD700;
+}
+
+.review-date {
+  font-size: 12px;
+  color: #aaa;
+  margin-bottom: 5px;
+}
+.review-content {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #ccc;
+}

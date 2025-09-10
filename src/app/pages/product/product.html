@@ -1,0 +1,9 @@
+<h2>NEW COLLECTION</h2>
+<div class="container">
+    <div class="row">
+        @for(item of items;track item.id) {
+            <div class="col-md-3">
+                <app-cards [card]="item"></app-cards>
+        </div>
+        }
+</div>

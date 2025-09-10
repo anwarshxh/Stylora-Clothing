@@ -1,0 +1,96 @@
+.card
+{
+    height: 420px;
+    margin: 20px;
+    border: 2.5px solid #c8a951;
+    border-radius: 0%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+    background-color: #ebe7df;
+}
+.card:hover
+{
+    transform: scale(1.04);
+    box-shadow: 0 5px 9px rgba(0, 0, 0, 0.1);
+}
+.ratings {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 8px;
+}
+.stars {
+    position: relative;
+    display: inline-block;
+    font-size: 18px;
+    letter-spacing: 2px;
+    color: #FFD700;
+    width: 90px;
+    overflow: hidden;
+}
+.empty-stars {
+    display: inline-block;
+    color: #ccc;
+}
+.filled-stars {
+    position: absolute;
+    left: 0;
+    top: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    color: #dabe25;
+}
+.rating-count {
+    margin-left: 6px;
+    font-size: 14px;
+    color: #333;
+}
+.button-container {
+    text-align: center;
+    margin-top: 15px;
+}
+.card-title{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #333;
+    text-align: center;
+}
+.card-price{
+    font-size: 18px;
+    font-family:'Times New Roman', Times, serif;
+    color: #d09d10;
+    margin-top: 8px;
+    margin-bottom: 9px;
+    text-align: center;
+    font-weight: bold;
+
+}
+.btn-gold {
+    background-color: #c8a951;
+    color: white;
+    padding: 8px 14px;
+    text-align: center;
+    font-size: 16px;
+    margin-top: 8px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: background-color 0.3s ease;
+
+}
+a.btn-gold:hover {
+    background-color: #a8903d;
+    color: white;
+    text-decoration: none;
+}
+.rating {
+    font-size: 14px;
+    color: #66614d;
+    text-align: center;
+    margin-bottom: 8px;
+}
+.card-img-top{
+    margin-top: 13px;
+}

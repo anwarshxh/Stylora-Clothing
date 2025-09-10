@@ -1,0 +1,11 @@
+h2 {
+    text-align: center;
+    color: rgb(228, 221, 221);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 35px;
+    margin-top: 20px;
+}
+.container
+{
+    padding:0px
+}

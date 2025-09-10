@@ -1,0 +1,124 @@
+<div class="container-fluid product-container">
+    <div class="row breadcrumb-row">
+        <div class="col-12">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="#">Home</a></li>
+                    <li class="breadcrumb-item"><a href="#">{{product.category}}</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">{{product.title}}</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+
+    <div class="row">
+        <div class="col-lg-5 col-md-12 mb-4">
+            <div class="product-image-container">
+                <img class="main-image" [src]="product.thumbnail" alt="{{product.title}}">
+            </div>
+            <div class="description-section mt-4">
+                <h2>About this item</h2>
+                <p>{{product.description}}</p>
+            </div>
+        </div>
+
+        <div class="col-lg-7 col-md-12">
+            <h1 class="product-title">{{product.title}}</h1>
+
+
+            <div class="ratings">
+                <span class="stars">
+                    <span class="filled-stars" [style.width.%]="(product.rating/5)*100">★★★★★</span>
+                    <span class="empty-stars">☆☆☆☆☆</span>
+                </span>
+                <span class="rating-count">{{product.rating}} ({{product.reviews?.length || 3}} ratings)</span>
+            </div>
+
+            <hr>
+
+
+            <div class="price-box">
+                <span class="price-label">Price: </span>
+                <span class="current-price">${{product.price}}</span>
+                <span class="original-price">M.R.P.:
+                    ${{(product.price/(1-(product.discountPercentage/100))).toFixed(2)}}</span>
+                <span class="discount-badge">{{product.discountPercentage}}% off</span>
+            </div>
+
+            <div class="availability-box">
+                <span class="availability-status">{{product.availabilityStatus || "In Stock"}}</span>
+            </div>
+
+
+            <div class="delivery-info">
+                <p class="free-delivery">{{product.shippingInformation || "Ships in 3-5 business days"}}</p>
+                <p class="warranty">{{product.warrantyInformation || "1 week warranty"}}</p>
+            </div>
+
+
+            <div class="purchase-options">
+                <button class="btn btn-add-to-cart">Add to Cart</button>
+                <button class="btn btn-buy-now">Buy Now</button>
+            </div>
+
+            <hr>
+
+
+            <div class="product-specs">
+                <table class="specs-table">
+                    <tr>
+                        <td class="spec-label">SKU</td>
+                        <td class="spec-value">{{product.sku}}</td>
+                    </tr>
+                    <tr>
+                        <td class="spec-label">Weight</td>
+                        <td class="spec-value">{{product.weight}}g</td>
+                    </tr>
+                    <tr>
+                        <td class="spec-label">Dimensions</td>
+                        <td class="spec-value">{{product.dimensions?.width}} × {{product.dimensions?.height}} ×
+                            {{product.dimensions?.depth}} mm</td>
+                    </tr>
+                    <tr>
+                        <td class="spec-label">Stock</td>
+                        <td class="spec-value">{{product.stock}} units</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="row mt-4">
+        <div class="col-12">
+            <h2>Customer Reviews</h2>
+            <div class="reviews-section">
+                <div class="overall-rating">
+                    <p>overall rating</p>
+                    <div class="stars large">
+                        <span class="filled-stars" [style.width.%]="(product.rating/5)*100">★★★★★</span>
+                        <span class="empty-stars">☆☆☆☆☆</span>
+                    </div>
+                    <span class="rating-value">{{product.rating}} out of 5</span>
+                </div>
+                <hr>
+
+                @for (review of product.reviews; track review) {
+                <div class="review-item">
+                    <div class="review-header">
+                        <div class="stars">
+                            <span class="filled-stars" [style.width.%]="(review.rating/5)*100">★★★★★</span>
+                            <span class="empty-stars">☆☆☆☆☆</span>
+                        </div>
+                        <span class="reviewer-name">{{review.reviewerName}}</span>
+                    </div>
+                    <p class="review-date">{{review.date}}</p>
+                    <p class="review-content">{{review.comment}}</p>
+                </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>

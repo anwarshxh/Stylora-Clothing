@@ -1,0 +1,17 @@
+<div class="card" style="width: 20rem;">
+  <img src={{card.thumbnail}} class="card-img-top" alt="..." height="200px">
+  <div class="card-body">
+    <h5 class="card-title">{{card.title}}</h5>
+    <p class="card-price"><strong>Price:</strong> {{card.price}}$</p>
+    <div class="ratings">
+      <span class="stars">
+        <span class="filled-stars" [style.width.%]="(card.rating/5)*100">★★★★★</span>
+        <span class="empty-stars">☆☆☆☆☆</span>
+      </span>
+      <span class="rating-count">{{card.rating}}</span>
+    </div>
+    <div class="button-container">
+      <a class="btn btn-gold" routerLink="/product/{{card.id}}">View More</a>
+    </div>
+  </div>
+</div>
